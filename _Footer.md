@@ -1,0 +1,1 @@
+All links are believed to be from Public Domain.
