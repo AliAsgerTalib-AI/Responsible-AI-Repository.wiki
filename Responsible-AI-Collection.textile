@@ -1,0 +1,40 @@
+Welcome to the Responsible-AI-Repository Knowledge  base
+
+
+#Reading Links
+"Real-World Strategies for Model Debugging":https://towardsdatascience.com/strategies-for-model-debugging-aa822f1097ce
+"FTC Hearing #7: The Competition and Consumer Protection Issues of Algorithms, Artificial Intelligence, and Predictive Analytics":https://www.ftc.gov/news-events/events-calendar/ftc-hearing-7-competition-consumer-protection-21st-century
+"Using Artificial Intelligence and Algorithms":https://www.ftc.gov/news-events/blogs/business-blog/2020/04/using-artificial-intelligence-algorithms
+"AI-enabled future crime":https://www.ftc.gov/news-events/blogs/business-blog/2020/04/using-artificial-intelligence-algorithms
+"bnh.ai  |  a boutique law firm focused on AI and analytics":https://www.bnh.ai/public-resources
+"How We Analyzed the COMPAS Recidivism Algorithm":https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm
+"Researchers bypass airport and payment facial recognition systems using masks":https://www.engadget.com/2019-12-16-facial-recognition-fooled-masks.html
+"BIML Interactive Machine Learning Risk Framework":https://berryvilleiml.com/interactive/
+"Robust ML":https://www.robust-ml.org/
+
+
+#BOOKS
+Algorithms of Oppression: How Search Engines Reinforce Racism  by Safiya Umoja Noble 
+
+
+#Online Courses
+"Ethics in AI and Data Science":https://www.edx.org/course/ethics-in-ai-and-data-science 
+"Data Ethics AI and Responsible Innovation":https://www.edx.org/course/Data-Ethics-AI-and-Responsible-Innovation
+"Artificial Intelligence Ethics in Action":https://www.coursera.org/learn/ai-ethics-analysis
+
+#PrePrint/Published Papers
+"Emerging challenges in AI and the need for AI ethics education":https://link.springer.com/article/10.1007/s43681-020-00002-7
+"Ethical Implications of Bias in Machine Learning":https://aisel.aisnet.org/hicss-51/os/topics_in_os/6/
+"Socio-cognitive biases in folk AI ethics and risk discourse":https://link.springer.com/article/10.1007/s43681-021-00060-5#Sec5
+
+#AI Law
+"The Future of AI in Law: Changing the Legal Landscape":https://www.natlawreview.com/article/future-ai-law-changing-legal-landscape
+"FTC Issues New Guidance, Warning That Bias in Artificial Intelligence Could Create Potential Liability for Enforcement Actions":https://www.natlawreview.com/article/ftc-issues-new-guidance-warning-bias-artificial-intelligence-could-create-potential
+"An EU Blow Against the Black Box and a Road Map to Compliance":https://www.natlawreview.com/article/eu-blow-against-black-box-and-road-map-to-compliance
+"Court Rules that AI Cannot Qualify As “Inventor”":https://www.natlawreview.com/article/update-artificial-intelligence-court-rules-ai-cannot-qualify-inventor
+
+#Workshops
+" Law and Machine Learning workshop  ICML 2020 ( look for accepted papers from Menu)":https://sites.google.com/view/icml-law-and-ml-2020/
+
+#Explainable AI
+"AI as a Black Box: How Did You Decide That?":https://www.natlawreview.com/article/ai-black-box-how-did-you-decide
