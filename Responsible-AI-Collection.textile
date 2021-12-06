@@ -28,6 +28,7 @@ Algorithms of Oppression: How Search Engines Reinforce Racism  by Safiya Umoja N
 "Socio-cognitive biases in folk AI ethics and risk discourse":https://link.springer.com/article/10.1007/s43681-021-00060-5#Sec5
 
 #AI Law
+"Authors Guild, Inc. vs Google, Inc":https://en.wikipedia.org/wiki/Authors_Guild,_Inc._v._Google,_Inc.
 "The Future of AI in Law: Changing the Legal Landscape":https://www.natlawreview.com/article/future-ai-law-changing-legal-landscape
 "FTC Issues New Guidance, Warning That Bias in Artificial Intelligence Could Create Potential Liability for Enforcement Actions":https://www.natlawreview.com/article/ftc-issues-new-guidance-warning-bias-artificial-intelligence-could-create-potential
 "An EU Blow Against the Black Box and a Road Map to Compliance":https://www.natlawreview.com/article/eu-blow-against-black-box-and-road-map-to-compliance
