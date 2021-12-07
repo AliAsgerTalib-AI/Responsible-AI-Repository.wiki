@@ -14,6 +14,7 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 "Robust ML":https://www.robust-ml.org/
 "Google Responsible AI practices":https://ai.google/responsibilities/responsible-ai-practices/
 "Pre-Crime Policing: How Cops Are Using Algorithms to Predict Crimes":https://www.wired.com/video/watch/pre-crime-policing-how-cops-are-using-algorithms-to-predict-crimes
+"SHADOWDRAGON: INSIDE THE SOCIAL MEDIA SURVEILLANCE SOFTWARE THAT CAN WATCH YOUR EVERY MOVE":https://theintercept.com/2021/09/21/surveillance-social-media-police-microsoft-shadowdragon-kaseware/
 
 
 #BOOKS
