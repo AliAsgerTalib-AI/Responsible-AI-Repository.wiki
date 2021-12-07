@@ -19,6 +19,9 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 "Fears interviews done by robot AI 'stop clever working-class kids getting jobs'":https://www.mirror.co.uk/news/uk-news/fears-interviews-done-robot-ai-25617315
 "Duke professor wins AAAI Squirrel AI Award for pioneering socially responsible AI":https://aaai.org/Pressroom/Releases/release-21-1012.php
 "Amazon Created a Hiring Tool Using A.I. It Immediately Started Discriminating Against Women.":https://slate.com/business/2018/10/amazon-artificial-intelligence-hiring-discrimination-women.html
+"Google Has a Striking History of Bias Against Black Girls":https://time.com/5209144/google-search-engine-algorithm-bias-racism/
+
+
 
 #BOOKS
 Algorithms of Oppression: How Search Engines Reinforce Racism  by Safiya Umoja Noble 
