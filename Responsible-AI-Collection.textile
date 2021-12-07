@@ -48,6 +48,7 @@ Invisible Women: Exposing Data Bias in a World Designed for Men by Caroline Cria
 "Algorithmic decision making and the cost of fairness":https://arxiv.org/pdf/1701.08230.pdf
 "Algorithmic paranoia and the convivial alternative":https://journals.sagepub.com/doi/full/10.1177/2053951716671340
 "MACHINE BIAS Investigating Algorithmic Injustice - PRO PUBLICA":https://www.propublica.org/series/machine-bias
+"Algorithmic Decision Making and the Cost of Fairness":https://dl.acm.org/doi/10.1145/3097983.3098095
 
 
 
