@@ -17,6 +17,7 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 #BOOKS
 Algorithms of Oppression: How Search Engines Reinforce Racism  by Safiya Umoja Noble 
 The Ethical Algorithm: The Science of Socially Aware Algorithm Design by  Michael Kearns   
+Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy by Cathy O'Neil 
 
 
 #Online Courses
