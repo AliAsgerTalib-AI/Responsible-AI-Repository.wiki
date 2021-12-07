@@ -27,6 +27,7 @@ Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Dem
 "FAIRNESS AND MACHINE LEARNING by Solon Barocas, Moritz Hardt, Arvind Narayanan":https://fairmlbook.org/
 "Practical Fairness by Aileen Nielsen":https://www.oreilly.com/library/view/practical-fairness/9781492075721/
 The Rise of Big Data Policing: Surveillance, Race, and the Future of Law Enforcement  by Andrew G. Ferguson
+Invisible Women: Exposing Data Bias in a World Designed for Men by Caroline Criado Perez
 
 
 #Online Courses
@@ -40,6 +41,7 @@ The Rise of Big Data Policing: Surveillance, Race, and the Future of Law Enforce
 "Ethical Implications of Bias in Machine Learning":https://aisel.aisnet.org/hicss-51/os/topics_in_os/6/
 "Socio-cognitive biases in folk AI ethics and risk discourse":https://link.springer.com/article/10.1007/s43681-021-00060-5#Sec5
 "Aligning AI With Shared Human Values":https://arxiv.org/pdf/2008.02275.pdf
+"Big Data’s Disparate Impact":http://www.cs.yale.edu/homes/jf/BarocasSelbst.pdf
 
 
 #AI Law
