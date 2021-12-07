@@ -34,6 +34,7 @@ Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Dem
 "Ethical Implications of Bias in Machine Learning":https://aisel.aisnet.org/hicss-51/os/topics_in_os/6/
 "Socio-cognitive biases in folk AI ethics and risk discourse":https://link.springer.com/article/10.1007/s43681-021-00060-5#Sec5
 
+
 #AI Law
 "Authors Guild, Inc. vs Google, Inc":https://en.wikipedia.org/wiki/Authors_Guild,_Inc._v._Google,_Inc.
 "The Future of AI in Law: Changing the Legal Landscape":https://www.natlawreview.com/article/future-ai-law-changing-legal-landscape
