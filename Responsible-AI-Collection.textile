@@ -36,6 +36,7 @@ The Rise of Big Data Policing: Surveillance, Race, and the Future of Law Enforce
 "Emerging challenges in AI and the need for AI ethics education":https://link.springer.com/article/10.1007/s43681-020-00002-7
 "Ethical Implications of Bias in Machine Learning":https://aisel.aisnet.org/hicss-51/os/topics_in_os/6/
 "Socio-cognitive biases in folk AI ethics and risk discourse":https://link.springer.com/article/10.1007/s43681-021-00060-5#Sec5
+"Aligning AI With Shared Human Values":https://arxiv.org/pdf/2008.02275.pdf
 
 
 #AI Law
