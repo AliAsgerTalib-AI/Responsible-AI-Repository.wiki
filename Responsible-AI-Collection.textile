@@ -15,6 +15,7 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 "Google Responsible AI practices":https://ai.google/responsibilities/responsible-ai-practices/
 "Pre-Crime Policing: How Cops Are Using Algorithms to Predict Crimes":https://www.wired.com/video/watch/pre-crime-policing-how-cops-are-using-algorithms-to-predict-crimes
 "SHADOWDRAGON: Inside the Social Media Surveillance Software that can watch your every move":https://theintercept.com/2021/09/21/surveillance-social-media-police-microsoft-shadowdragon-kaseware/
+"Battling algorithmic bias how do we ensure algorithms treat us fairly?":https://dl.acm.org/doi/fullHtml/10.1145/2983270
 
 
 #BOOKS
