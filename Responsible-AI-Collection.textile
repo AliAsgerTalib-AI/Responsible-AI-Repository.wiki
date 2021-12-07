@@ -13,6 +13,7 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 "BIML Interactive Machine Learning Risk Framework":https://berryvilleiml.com/interactive/
 "Robust ML":https://www.robust-ml.org/
 "Google Responsible AI practices":https://ai.google/responsibilities/responsible-ai-practices/
+"Pre-Crime Policing: How Cops Are Using Algorithms to Predict Crimes":https://www.wired.com/video/watch/pre-crime-policing-how-cops-are-using-algorithms-to-predict-crimes
 
 
 #BOOKS
@@ -21,6 +22,7 @@ The Ethical Algorithm: The Science of Socially Aware Algorithm Design by  Michae
 Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy by Cathy O'Neil 
 "FAIRNESS AND MACHINE LEARNING by Solon Barocas, Moritz Hardt, Arvind Narayanan":https://fairmlbook.org/
 "Practical Fairness by Aileen Nielsen":https://www.oreilly.com/library/view/practical-fairness/9781492075721/
+The Rise of Big Data Policing: Surveillance, Race, and the Future of Law Enforcement  by Andrew G. Ferguson
 
 
 #Online Courses
