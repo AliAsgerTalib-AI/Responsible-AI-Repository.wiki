@@ -18,6 +18,8 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 Algorithms of Oppression: How Search Engines Reinforce Racism  by Safiya Umoja Noble 
 The Ethical Algorithm: The Science of Socially Aware Algorithm Design by  Michael Kearns   
 Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy by Cathy O'Neil 
+"FAIRNESS AND MACHINE LEARNING by Solon Barocas, Moritz Hardt, Arvind Narayanan":https://fairmlbook.org/
+"Practical Fairness by Aileen Nielsen":https://www.oreilly.com/library/view/practical-fairness/9781492075721/
 
 
 #Online Courses
