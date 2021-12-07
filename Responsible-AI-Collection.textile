@@ -45,6 +45,10 @@ Invisible Women: Exposing Data Bias in a World Designed for Men by Caroline Cria
 "Socio-cognitive biases in folk AI ethics and risk discourse":https://link.springer.com/article/10.1007/s43681-021-00060-5#Sec5
 "Aligning AI With Shared Human Values":https://arxiv.org/pdf/2008.02275.pdf
 "Big Data’s Disparate Impact":http://www.cs.yale.edu/homes/jf/BarocasSelbst.pdf
+"Algorithmic decision making and the cost of fairness":https://arxiv.org/pdf/1701.08230.pdf
+"Algorithmic paranoia and the convivial alternative":https://journals.sagepub.com/doi/full/10.1177/2053951716671340
+"MACHINE BIAS Investigating Algorithmic Injustice - PRO PUBLICA":https://www.propublica.org/series/machine-bias
+
 
 
 #AI Law
