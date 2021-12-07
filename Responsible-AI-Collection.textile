@@ -16,12 +16,14 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 
 #BOOKS
 Algorithms of Oppression: How Search Engines Reinforce Racism  by Safiya Umoja Noble 
+The Ethical Algorithm: The Science of Socially Aware Algorithm Design by  Michael Kearns   
 
 
 #Online Courses
 "Ethics in AI and Data Science":https://www.edx.org/course/ethics-in-ai-and-data-science 
 "Data Ethics AI and Responsible Innovation":https://www.edx.org/course/Data-Ethics-AI-and-Responsible-Innovation
 "Artificial Intelligence Ethics in Action":https://www.coursera.org/learn/ai-ethics-analysis
+
 
 #PrePrint/Published Papers
 "Emerging challenges in AI and the need for AI ethics education":https://link.springer.com/article/10.1007/s43681-020-00002-7
@@ -35,8 +37,10 @@ Algorithms of Oppression: How Search Engines Reinforce Racism  by Safiya Umoja N
 "An EU Blow Against the Black Box and a Road Map to Compliance":https://www.natlawreview.com/article/eu-blow-against-black-box-and-road-map-to-compliance
 "Court Rules that AI Cannot Qualify As “Inventor”":https://www.natlawreview.com/article/update-artificial-intelligence-court-rules-ai-cannot-qualify-inventor
 
+
 #Workshops
 " Law and Machine Learning workshop  ICML 2020 ( look for accepted papers from Menu)":https://sites.google.com/view/icml-law-and-ml-2020/
+
 
 #Explainable AI
 "AI as a Black Box: How Did You Decide That?":https://www.natlawreview.com/article/ai-black-box-how-did-you-decide
