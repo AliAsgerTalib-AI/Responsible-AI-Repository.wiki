@@ -12,6 +12,7 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 "Researchers bypass airport and payment facial recognition systems using masks":https://www.engadget.com/2019-12-16-facial-recognition-fooled-masks.html
 "BIML Interactive Machine Learning Risk Framework":https://berryvilleiml.com/interactive/
 "Robust ML":https://www.robust-ml.org/
+"Google Responsible AI practices":https://ai.google/responsibilities/responsible-ai-practices/
 
 
 #BOOKS
