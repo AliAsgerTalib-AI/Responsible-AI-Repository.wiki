@@ -17,8 +17,8 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 "SHADOWDRAGON: Inside the Social Media Surveillance Software that can watch your every move":https://theintercept.com/2021/09/21/surveillance-social-media-police-microsoft-shadowdragon-kaseware/
 "Battling algorithmic bias how do we ensure algorithms treat us fairly?":https://dl.acm.org/doi/fullHtml/10.1145/2983270
 "Fears interviews done by robot AI 'stop clever working-class kids getting jobs'":https://www.mirror.co.uk/news/uk-news/fears-interviews-done-robot-ai-25617315
-
 "Duke professor wins AAAI Squirrel AI Award for pioneering socially responsible AI":https://aaai.org/Pressroom/Releases/release-21-1012.php
+
 
 #BOOKS
 Algorithms of Oppression: How Search Engines Reinforce Racism  by Safiya Umoja Noble 
