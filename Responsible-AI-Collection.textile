@@ -31,6 +31,7 @@ Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Dem
 "Practical Fairness by Aileen Nielsen":https://www.oreilly.com/library/view/practical-fairness/9781492075721/
 The Rise of Big Data Policing: Surveillance, Race, and the Future of Law Enforcement  by Andrew G. Ferguson
 Invisible Women: Exposing Data Bias in a World Designed for Men by Caroline Criado Perez
+Automating Inequality by Virginia Eubanks
 
 
 #Online Courses
