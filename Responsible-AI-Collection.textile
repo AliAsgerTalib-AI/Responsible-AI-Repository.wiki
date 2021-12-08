@@ -54,6 +54,7 @@ Automating Inequality by Virginia Eubanks
 
 
 #AI Law
+"New AI Regulations Are Coming. Is Your Organization Ready?":https://hbr.org/2021/04/new-ai-regulations-are-coming-is-your-organization-ready
 "Authors Guild, Inc. vs Google, Inc":https://en.wikipedia.org/wiki/Authors_Guild,_Inc._v._Google,_Inc.
 "The Future of AI in Law: Changing the Legal Landscape":https://www.natlawreview.com/article/future-ai-law-changing-legal-landscape
 "FTC Issues New Guidance, Warning That Bias in Artificial Intelligence Could Create Potential Liability for Enforcement Actions":https://www.natlawreview.com/article/ftc-issues-new-guidance-warning-bias-artificial-intelligence-could-create-potential
