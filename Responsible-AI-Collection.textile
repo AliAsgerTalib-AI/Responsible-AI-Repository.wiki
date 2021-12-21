@@ -2,6 +2,7 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 
 
 #Reading Links
+
 "NIST AI Risk Management Framework":https://www.nist.gov/news-events/events/2021/10/kicking-nist-ai-risk-management-framework
 "Real-World Strategies for Model Debugging":https://towardsdatascience.com/strategies-for-model-debugging-aa822f1097ce
 "FTC Hearing #7: The Competition and Consumer Protection Issues of Algorithms, Artificial Intelligence, and Predictive Analytics":https://www.ftc.gov/news-events/events-calendar/ftc-hearing-7-competition-consumer-protection-21st-century
@@ -41,6 +42,7 @@ Automating Inequality by Virginia Eubanks
 
 
 #PrePrint/Published Papers
+"Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database":https://arxiv.org/pdf/2011.08512.pdf
 "Emerging challenges in AI and the need for AI ethics education":https://link.springer.com/article/10.1007/s43681-020-00002-7
 "Ethical Implications of Bias in Machine Learning":https://aisel.aisnet.org/hicss-51/os/topics_in_os/6/
 "Socio-cognitive biases in folk AI ethics and risk discourse":https://link.springer.com/article/10.1007/s43681-021-00060-5#Sec5
@@ -68,5 +70,7 @@ Automating Inequality by Virginia Eubanks
 
 #Explainable AI
 "AI as a Black Box: How Did You Decide That?":https://www.natlawreview.com/article/ai-black-box-how-did-you-decide
+
+"Artificial Intelligence Incident Database":https://incidentdatabase.ai/
 
 
