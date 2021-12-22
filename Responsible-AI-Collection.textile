@@ -41,7 +41,7 @@ Automating Inequality by Virginia Eubanks
 "Artificial Intelligence Ethics in Action":https://www.coursera.org/learn/ai-ethics-analysis
 
 
-#PrePrint/Published Papers
+#PrePrint/(Pre) Published Papers
 "Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database":https://arxiv.org/pdf/2011.08512.pdf
 "Emerging challenges in AI and the need for AI ethics education":https://link.springer.com/article/10.1007/s43681-020-00002-7
 "Ethical Implications of Bias in Machine Learning":https://aisel.aisnet.org/hicss-51/os/topics_in_os/6/
@@ -52,6 +52,7 @@ Automating Inequality by Virginia Eubanks
 "Algorithmic paranoia and the convivial alternative":https://journals.sagepub.com/doi/full/10.1177/2053951716671340
 "MACHINE BIAS Investigating Algorithmic Injustice - PRO PUBLICA":https://www.propublica.org/series/machine-bias
 "Algorithmic Decision Making and the Cost of Fairness":https://dl.acm.org/doi/10.1145/3097983.3098095
+"Overcoming Failures of Imagination in AI Infused System Development and Deployment":https://arxiv.org/pdf/2011.13416.pdf
 
 
 
