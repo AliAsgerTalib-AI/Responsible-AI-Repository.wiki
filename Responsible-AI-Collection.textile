@@ -53,8 +53,8 @@ Automating Inequality by Virginia Eubanks
 "MACHINE BIAS Investigating Algorithmic Injustice - PRO PUBLICA":https://www.propublica.org/series/machine-bias
 "Algorithmic Decision Making and the Cost of Fairness":https://dl.acm.org/doi/10.1145/3097983.3098095
 "Overcoming Failures of Imagination in AI Infused System Development and Deployment":https://arxiv.org/pdf/2011.13416.pdf
-
-
+"Model Cards for Model Reporting":https://arxiv.org/pdf/1810.03993.pdf
+"Datasheets for Datasets":https://arxiv.org/pdf/1803.09010.pdf
 
 #AI Law
 "New AI Regulations Are Coming. Is Your Organization Ready?":https://hbr.org/2021/04/new-ai-regulations-are-coming-is-your-organization-ready
