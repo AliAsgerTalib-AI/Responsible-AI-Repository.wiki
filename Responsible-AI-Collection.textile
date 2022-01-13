@@ -1,4 +1,4 @@
-Welcome to the Responsible-AI-Repository Knowledge  base
+Welcome to the Responsible-AI-Repository Knowledge Base
 
 
 #Reading Links
@@ -22,23 +22,6 @@ Welcome to the Responsible-AI-Repository Knowledge  base
 "Amazon Created a Hiring Tool Using A.I. It Immediately Started Discriminating Against Women.":https://slate.com/business/2018/10/amazon-artificial-intelligence-hiring-discrimination-women.html
 "Google Has a Striking History of Bias Against Black Girls":https://time.com/5209144/google-search-engine-algorithm-bias-racism/
 
-
-
-#BOOKS
-Algorithms of Oppression: How Search Engines Reinforce Racism  by Safiya Umoja Noble 
-The Ethical Algorithm: The Science of Socially Aware Algorithm Design by  Michael Kearns   
-Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy by Cathy O'Neil 
-"FAIRNESS AND MACHINE LEARNING by Solon Barocas, Moritz Hardt, Arvind Narayanan":https://fairmlbook.org/
-"Practical Fairness by Aileen Nielsen":https://www.oreilly.com/library/view/practical-fairness/9781492075721/
-The Rise of Big Data Policing: Surveillance, Race, and the Future of Law Enforcement  by Andrew G. Ferguson
-Invisible Women: Exposing Data Bias in a World Designed for Men by Caroline Criado Perez
-Automating Inequality by Virginia Eubanks
-
-
-#Online Courses
-"Ethics in AI and Data Science":https://www.edx.org/course/ethics-in-ai-and-data-science 
-"Data Ethics AI and Responsible Innovation":https://www.edx.org/course/Data-Ethics-AI-and-Responsible-Innovation
-"Artificial Intelligence Ethics in Action":https://www.coursera.org/learn/ai-ethics-analysis
 
 
 #PrePrint/(Pre) Published Papers
