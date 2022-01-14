@@ -21,6 +21,7 @@ Welcome to the Responsible-AI-Repository Knowledge Base
 "Duke professor wins AAAI Squirrel AI Award for pioneering socially responsible AI":https://aaai.org/Pressroom/Releases/release-21-1012.php
 "Amazon Created a Hiring Tool Using A.I. It Immediately Started Discriminating Against Women.":https://slate.com/business/2018/10/amazon-artificial-intelligence-hiring-discrimination-women.html
 "Google Has a Striking History of Bias Against Black Girls":https://time.com/5209144/google-search-engine-algorithm-bias-racism/
+"Moral Machine - MIT":https://www.moralmachine.net/
 
 
 
