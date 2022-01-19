@@ -3,6 +3,7 @@ Welcome to the Responsible-AI-Repository Knowledge Base
 
 #Reading Links
 
+"An Accountability Framework for Federal Agencies and Other Entities":https://www.gao.gov/assets/gao-21-519sp.pdf
 "NIST AI Risk Management Framework":https://www.nist.gov/news-events/events/2021/10/kicking-nist-ai-risk-management-framework
 "Real-World Strategies for Model Debugging":https://towardsdatascience.com/strategies-for-model-debugging-aa822f1097ce
 "FTC Hearing #7: The Competition and Consumer Protection Issues of Algorithms, Artificial Intelligence, and Predictive Analytics":https://www.ftc.gov/news-events/events-calendar/ftc-hearing-7-competition-consumer-protection-21st-century
