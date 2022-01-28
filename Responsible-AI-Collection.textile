@@ -3,6 +3,7 @@ Welcome to the Responsible-AI-Repository Knowledge Base
 
 #Reading Links
 
+"GAO-100 :- An Accountability Framework for Federal Agencies and Other Entities":https://www.gao.gov/assets/gao-21-519sp.pdf
 "NIST - AI RISK MANAGEMENT FRAMEWORK":https://www.nist.gov/itl/ai-risk-management-framework
 "Summary Analysis of Responses to the NIST Artificial Intelligence Risk Management Framework (AI RMF) - Request for Information (RFI)":https://www.nist.gov/system/files/documents/2021/10/15/AI%20RMF_RFI%20Summary%20Report.pdf
 "Taxonomy of AI Risk - Draft":https://www.nist.gov/system/files/documents/2021/10/15/taxonomy_AI_risks.pdf
@@ -54,7 +55,8 @@ Welcome to the Responsible-AI-Repository Knowledge Base
 
 
 #Workshops
-" Law and Machine Learning workshop  ICML 2020 ( look for accepted papers from Menu)":https://sites.google.com/view/icml-law-and-ml-2020/
+"Law and Machine Learning workshop  ICML 2020 ( look for accepted papers from Menu)":https://sites.google.com/view/icml-law-and-ml-2020/
+"NIST : Bias in AI Workshop":https://www.nist.gov/news-events/events/2020/08/bias-ai-workshop
 
 
 #Explainable AI
