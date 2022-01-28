@@ -15,3 +15,5 @@ Invisible Women: Exposing Data Bias in a World Designed for Men by Caroline Cria
 Automating Inequality by Virginia Eubanks
 
 Atlas of AI  by Kate Crawford
+
+Responsible Artificial Intelligence   Virginia Dignum
