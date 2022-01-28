@@ -31,6 +31,7 @@ Welcome to the Responsible-AI-Repository Knowledge Base
 
 
 #PrePrint/(Pre) Published Papers
+"Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing":https://dl.acm.org/doi/pdf/10.1145/3351095.3372873
 "Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database":https://arxiv.org/pdf/2011.08512.pdf
 "Emerging challenges in AI and the need for AI ethics education":https://link.springer.com/article/10.1007/s43681-020-00002-7
 "Ethical Implications of Bias in Machine Learning":https://aisel.aisnet.org/hicss-51/os/topics_in_os/6/
