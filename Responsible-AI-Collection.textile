@@ -27,6 +27,7 @@ Welcome to the Responsible-AI-Repository Knowledge Base
 "Amazon Created a Hiring Tool Using A.I. It Immediately Started Discriminating Against Women.":https://slate.com/business/2018/10/amazon-artificial-intelligence-hiring-discrimination-women.html
 "Google Has a Striking History of Bias Against Black Girls":https://time.com/5209144/google-search-engine-algorithm-bias-racism/
 "Moral Machine - MIT":https://www.moralmachine.net/
+"Microsoft Responsible AI resources":https://www.microsoft.com/en-us/ai/responsible-ai-resources
 
 
 
@@ -62,7 +63,7 @@ Welcome to the Responsible-AI-Repository Knowledge Base
 
 #Explainable AI
 "AI as a Black Box: How Did You Decide That?":https://www.natlawreview.com/article/ai-black-box-how-did-you-decide
-
 "Artificial Intelligence Incident Database":https://incidentdatabase.ai/
 
-
+#Industry Videos
+"An ONC Artificial Intelligence Showcase – Seizing the Opportunities and Managing the Risks of Use of AI in Health IT":https://www.healthit.gov/news/events/onc-artificial-intelligence-showcase-seizing-opportunities-and-managing-risks-use-ai
